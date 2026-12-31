@@ -15,7 +15,7 @@ data class TinyAsrPack(
     val languageCodes: List<String>
 ) {
     val downloadUrl: String
-        get() = "$HF_BASE_URL/$remoteFileName"
+        get() = "${LanguageCatalog.HF_BASE_URL}/$remoteFileName"
 }
 
 /**
